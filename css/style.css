@@ -1,0 +1,82 @@
+#container {
+	position: relative;
+	margin: 6px auto;
+	height: auto;
+	width: 1000px;
+}
+
+#banner {
+	float: left;
+	height: 150px;
+	width: 100%;
+	background-color: #00C;
+}
+
+#main {
+    display: flex; /* Thay float bằng flex */
+    width: 1000px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#left {
+    width: 150px;
+    background-color: #0FF;
+    padding: 10px;
+}
+
+.right {
+    display: flex;
+    flex-wrap: wrap;  /* Cho phép các sản phẩm gói lại khi hết chỗ */
+    justify-content: flex-start; /* Căn lề trái */
+    gap: 20px; /* Khoảng cách giữa các sản phẩm */
+    width: calc(100% - 150px);  /* Lấy chiều rộng còn lại */
+    background-color: #ff6666;
+    padding: 10px;
+}
+
+
+.sanpham {
+    width: calc(25% - 20px);  /* 4 cột trên mỗi hàng */
+    min-width: 200px;
+    background-color: #fff;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease;
+}
+
+.sanpham:hover {
+    transform: translateY(-5px);
+}
+
+.sanpham img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+}
+
+.sanpham_ten {
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.sanpham_gia {
+    color: brown;
+    margin-top: 5px;
+    text-align: center;
+}
+
+
+#footer {
+	float:left;
+	height: 100px;
+	width: 1000px;
+	background-color: #FF3;
+}/* CSS Document */
+
